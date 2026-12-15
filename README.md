@@ -8,9 +8,9 @@
 | o1 | Intro / Python Refresher with AI (Optional) | [Python Refresher](https://github.com/schraudog/VT-AGI-01-Python-Refresher) |  |
 | o2 | Foundations of AI & Agentic AI |  |  |
 | o3 | Generative AI Tech Stack and Prompt Engineering |  |  |
-| o4 | LLM Internals & Planning Systems |  |  |
-| o5 | Multi-Agent Ecosystems (I) |  |  |
-| o6 | Multi-Agent Ecosystems (II) |  |  |
+| o4 | LLM Internals & Planning Systems | [RAG PipeLine](https://github.com/schraudog/VT-AGI-04-RAG-PipeLine) |  |
+| o5 | Multi-Agent Ecosystems (I) | [Agentic RAG](https://github.com/schraudog/VT-AGI-05-Agentic-RAG) |  |
+| o6 | Multi-Agent Ecosystems (II) | [AI LinkedIn Content Automation](https://github.com/schraudog/VT-AGI-06-AI-LinkedIn-Content-Automation) |  |
 | o7 | Model Context & Tooling Protocol |  |  |
 | o8 | Metrics, GTM & ROI |  |  |
 | o9 | Agentic UX Design & Transparency |  |  |
