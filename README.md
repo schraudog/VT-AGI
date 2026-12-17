@@ -14,7 +14,7 @@
 | o7 | Model Context & Tooling Protocol |  |  |
 | o8 | Metrics, GTM & ROI |  |  |
 | o9 | Agentic UX Design & Transparency |  |  |
-| 10 | Dev Tools & Product Readiness |  |  |
+| 10 | Dev Tools & Product Readiness | [Agent Workflow Planner](https://github.com/schraudog/VT-AGI-10-Agent-Workflow-Planner) |  |
 | 11 | Develop AI Agents on Azure (Microsoft) |  |  |
 | 12 | Capstone - Product Strategy Simulation |  |  |
 | E1 | Elective 1: AI Impact Studio |  |  |
